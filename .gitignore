@@ -1,0 +1,25 @@
+﻿# Java
+*.class
+*.jar
+*.war
+out/
+target/
+nbproject/private/
+
+# Ruby
+.bundle/
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.zip
+*.tar

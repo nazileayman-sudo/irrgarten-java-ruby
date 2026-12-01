@@ -1,0 +1,87 @@
+package irrgarten;
+
+public class Gamestate
+{
+    //ATRIBUTOS DE INSTANCIA
+    private String labyrinth;
+    private String players;
+    private String monsters;
+    private int currentPlayer;
+    private boolean winner;
+    private String log;
+    
+    
+    //CONSTRUCTOR
+    public Gamestate(String labyrinth, String players, String monsters,
+                     int currentPlayer, boolean winner, String log)
+    {
+    this.labyrinth = labyrinth;
+    this.players = players;
+    this.monsters = monsters;
+    this.currentPlayer = currentPlayer;
+    this.winner = winner;
+    this.log = log;
+    }
+    
+    public String getLabyrinth()
+    {
+    return labyrinth;
+    }
+
+    public void setLabyrinth(String labyrinth)
+    {
+        this.labyrinth = labyrinth;
+    }
+
+    public String getPlayers()
+    {
+        return players;
+    }
+
+    public void setPlayers(String players)
+    {
+        this.players = players;
+    }
+
+    public String getMonsters()
+    {
+        return monsters;
+    }
+
+    public void setMonsters(String monsters)
+    {
+        this.monsters = monsters;
+    }
+
+    public int getCurrentPlayer()
+    {
+        return currentPlayer;
+    }
+
+    public void setCurrentPlayer(int currentPlayer)
+    {
+        this.currentPlayer = currentPlayer;
+    }
+
+    public boolean isWinner()
+    {
+        return winner;
+    }
+
+    public void setWinner(boolean winner)
+    {
+        this.winner = winner;
+    }
+
+    public String getLog()
+    {
+        return log;
+    }
+
+    public void setLog(String log)
+    {
+        this.log = log;
+    }
+
+ 
+}

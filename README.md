@@ -1,82 +1,44 @@
-# Irrgarten – Object-Oriented Labyrinth Game (Java & Ruby)
+# Irrgarten (Java and Ruby)
 
-## Overview
-Irrgarten is an object-oriented labyrinth game implemented in both Java and Ruby. The project models a turn-based game where players navigate a labyrinth, interact with monsters, and manage combat elements such as weapons and shields. Building the same domain model in two languages demonstrates adaptability, strong OOP fundamentals, and language-agnostic software design thinking.
+Irrgarten is a turn-based labyrinth game. I implemented the same game in Java and in Ruby, mainly to practice object-oriented design and to see how the same domain model looks in two different languages.
 
-## Features
-- **Dual-language implementation**: Java and Ruby versions of the same game domain.
-- **Domain modeling**: players, monsters, labyrinth, dice, weapons, shields, and game state.
-- **Turn-based game flow**: game controller/UI logic separated from core domain rules.
-- **Extensible OOP design**: clear entity responsibilities and reusable game abstractions.
+## What's inside
 
-## Technologies
-- Java
-- Ruby
-- Object-Oriented Programming (encapsulation, inheritance, polymorphism)
-- Console-based UI / text controller
-
-## Project Structure
-```text
-irrgarten-java-ruby/
-├── java/
-│   ├── src/            # Java source code
-│   └── docs/
-├── ruby/
-│   ├── lib/            # Ruby source code
-│   └── docs/
-├── docs/               # Shared documentation
-├── .gitignore
-└── README.md
-```
-
-## Installation
-### Prerequisites
-- Java JDK 11+ (or compatible)
-- Ruby 3.0+ (or compatible)
-
-### Clone
-```bash
-git clone <repository-url>
-cd irrgarten-java-ruby
-```
+- `java/src/`: the Java implementation, including the game model, controller and a text UI.
+- `ruby/lib/`: the Ruby implementation of the same game.
+- The game has players, monsters, a labyrinth, dice, weapons and shields.
 
 ## Build
-### Java
+
+For Java you need a JDK:
+
 ```bash
 cd java
 javac -d out $(find src -name "*.java")
 ```
 
-### Ruby
-Ruby does not require compilation.
+Ruby does not need a build step.
 
-## Usage
-### Run Java version
+## Run
+
+Java:
+
 ```bash
 cd java
 java -cp out main.Main
 ```
 
-### Run Ruby version
+Ruby:
+
 ```bash
 cd ruby
 ruby lib/main/main.rb
 ```
 
-## Learning Outcomes
-- Applied OOP principles across two programming languages.
-- Modeled a non-trivial domain with clear class responsibilities.
-- Practiced separation of concerns between game logic, control flow, and UI.
-- Improved ability to read, implement, and maintain multi-file codebases.
+## Notes
 
-## Future Improvements
-- Add automated tests (JUnit for Java, Minitest/RSpec for Ruby).
-- Add a build tool for Java (Maven/Gradle).
-- Create a unified game configuration format.
-- Improve documentation with class diagrams and gameplay examples.
-
-## Attribution
-See [ATTRIBUTION.md](ATTRIBUTION.md) for course/student attribution notes.
+The two versions are not a line-by-line translation. I kept the same game rules but adapted the code to the language. The Java version uses a simple text controller; the Ruby version has a small text UI.
 
 ## License
-This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+MIT — see [LICENSE](LICENSE).
